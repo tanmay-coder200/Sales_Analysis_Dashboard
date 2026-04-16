@@ -10,7 +10,7 @@ The dashboard helps businesses make **data-driven decisions** by visualizing key
 
 ## 🖼️ Dashboard Preview
 
-
+![image alt](https://github.com/tanmay-coder200/Sales_Analysis_Dashboard/blob/220c56b66f1a598e9b596767e5bdbe890a344442/Dashboard.png)
 
 ---
 
